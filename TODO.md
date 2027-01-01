@@ -1,4 +1,0 @@
-# TODO
-
-[] liblame
-[] libvorbis

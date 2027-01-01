@@ -1,8 +1,12 @@
-# volume du conteneur docker centos
-centos
+# répertoire de téléchargement des sources
+src
 
-# volume du conteneur docker debian
-debian
+# répertoires de compilation, par OS
+build
+bin
 
 # MacOS...
 .DS_Store
+
+conf.ini.sh
+
